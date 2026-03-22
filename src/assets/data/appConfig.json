@@ -1,0 +1,6 @@
+{
+    "name": "Prj_consultaTransportadoras",
+    "version": "1.0.0",
+    "productLine": "TOTVS Protheus",
+    "api_BaseUrl": "http://localhost:8080/rest"
+}
